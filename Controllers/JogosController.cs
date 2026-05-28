@@ -54,7 +54,30 @@ public class JogosController : ControllerBase
     {
         try
         {
-            var sql = @"--Query aqui
+            var sql = @"
+                    SELECT
+                    J.id AS IdJogo,
+                    J.DataHora,
+                    E.Nome AS Estadio,
+                    E.Cidade,
+                    S1.Nome AS SelecaoMandante,
+                    JS1.Gols AS GolsMandante,
+                    JS1.GolsDecisaoPenaltis AS GolsDecisaoPenaltisMandante,
+                    T1.Nome AS TecnicoMandante,
+                    S2.Nome AS SelecaoVisitante,
+                    JS2.Gols AS GolsVisitante,
+                    JS2.GolsDecisaoPenaltis AS GolsDecisaoPenaltisVisitante,
+                    T2.Nome AS TecnicoVisitante
+                    FROM TB_JOGOS J
+                    INNER JOIN TB_ESTADIOS E ON E.Id = J.EstadioId
+                    INNER JOIN TB_JOGOS_SELECOES JS1 ON JS1.JogoId = J.Id
+                    INNER JOIN TB_SELECOES S1 ON S1.Id = JS1.SelecaoId
+                    LEFT JOIN TB_TECNICOS T1 ON T1.SelecaoId = S1.Id
+                    INNER JOIN TB_JOGOS_SELECOES JS2 ON JS2.JogoId = J.Id AND JS2.SelecaoId <> JS1.SelecaoId
+                    INNER JOIN TB_SELECOES S2 ON S2.Id = JS2.SelecaoId
+                    LEFT JOIN TB_TECNICOS T2 ON T2.SelecaoId = S2.Id
+                    WHERE S1.Id < S2.Id
+                    ORDER BY J.Id
             ";
 
             var resultado = await _context.Database.SqlQueryRaw<JogoDTO>(sql)
