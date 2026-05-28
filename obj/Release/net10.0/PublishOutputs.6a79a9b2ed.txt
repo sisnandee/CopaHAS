@@ -1,6 +1,12 @@
 D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\CopaHAS.exe
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\publish\web.config
 D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\appsettings.Development.json
 D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\appsettings.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\publish\appsettings.Development.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\publish\appsettings.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\publish\CopaHAS.deps.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\publish\CopaHAS.runtimeconfig.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\publish\CopaHAS.staticwebassets.endpoints.json
 D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\CopaHAS.dll
 D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\CopaHAS.runtimeconfig.json
 D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\publish\CopaHAS.pdb

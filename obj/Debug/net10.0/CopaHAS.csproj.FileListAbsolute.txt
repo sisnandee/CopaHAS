@@ -348,3 +348,16 @@ D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\obj\Debug\net10.0\refint\CopaHAS.dll
 D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\obj\Debug\net10.0\CopaHAS.pdb
 D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\obj\Debug\net10.0\CopaHAS.genruntimeconfig.cache
 D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\obj\Debug\net10.0\ref\CopaHAS.dll
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\obj\Debug\net10.0\CopaHAS.sourcelink.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\web.config
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\appsettings.Development.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\appsettings.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\CopaHAS.deps.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\CopaHAS.runtimeconfig.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\CopaHAS.staticwebassets.endpoints.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\publish\web.config
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\publish\appsettings.Development.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\publish\appsettings.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\publish\CopaHAS.deps.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\publish\CopaHAS.runtimeconfig.json
+D:\3 AI\Peixe e Victor\PAM 2\CopaHAS\bin\Debug\net10.0\publish\publish\CopaHAS.staticwebassets.endpoints.json

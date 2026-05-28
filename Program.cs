@@ -7,14 +7,20 @@ builder.Services.AddDbContext<DataContext>
 (
     options => 
     {
-        options.UseSqlServer(builder.Configuration.GetConnectionString("ConexaoSomee"));
+        options.UseSqlServer(builder.Configuration.GetConnectionString("ConexaoLocal"));
     }
 );
 
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
-builder.Services.AddControllers();
+builder.Services.AddControllers()
+                .AddJsonOptions(options =>
+                {
+                   options.JsonSerializerOptions.ReferenceHandler =
+                        System.Text.Json.Serialization.ReferenceHandler.IgnoreCycles; 
+                });
+
 
 var app = builder.Build();
 
